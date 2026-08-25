@@ -1,0 +1,325 @@
+.elementor-11072 .elementor-element.elementor-element-3fe4552 {
+    --display: flex;
+    --flex-direction: column;
+    --container-widget-width: calc((1 - var(--container-widget-flex-grow)) * 100%);
+    --container-widget-height: initial;
+    --container-widget-flex-grow: 0;
+    --container-widget-align-self: initial;
+    --flex-wrap-mobile: wrap;
+    --align-items: center;
+    --gap: 0px 0px;
+    --row-gap: 0px;
+    --column-gap: 0px;
+    --padding-top: 0px;
+    --padding-bottom: 0px;
+    --padding-left: 0px;
+    --padding-right: 0px;
+}
+
+.elementor-11072 .elementor-element.elementor-element-3fe4552:not(.elementor-motion-effects-element-type-background),
+.elementor-11072 .elementor-element.elementor-element-3fe4552>.elementor-motion-effects-container>.elementor-motion-effects-layer {
+    background-color: #121212;
+}
+
+.elementor-11072 .elementor-element.elementor-element-952b2a7 {
+    --display: flex;
+    --padding-top: 0px;
+    --padding-bottom: 0px;
+    --padding-left: 0px;
+    --padding-right: 0px;
+    --z-index: 2;
+}
+
+.elementor-11072 .elementor-element.elementor-element-4669feb .wcf__slider {
+    --slides-to-show: auto;
+    --space-between: 20px;
+}
+
+.elementor-11072 .elementor-element.elementor-element-4669feb .title {
+    color: #FFFFFF;
+    font-family: "Thunder", Sans-serif;
+    font-size: 200px;
+    font-weight: 600;
+    text-transform: uppercase;
+    line-height: 1em;
+}
+
+.elementor-11072 .elementor-element.elementor-element-8a3dc0c {
+    --display: flex;
+    --flex-direction: row;
+    --container-widget-width: calc((1 - var(--container-widget-flex-grow)) * 100%);
+    --container-widget-height: 100%;
+    --container-widget-flex-grow: 1;
+    --container-widget-align-self: stretch;
+    --flex-wrap-mobile: wrap;
+    --justify-content: space-between;
+    --align-items: center;
+    --padding-top: 10px;
+    --padding-bottom: 100px;
+    --padding-left: 20px;
+    --padding-right: 20px;
+    --z-index: 2;
+}
+
+.elementor-11072 .elementor-element.elementor-element-3b24e2d .wcf__btn a {
+    font-family: "DM Sans", Sans-serif;
+    font-size: 24px;
+    font-weight: 400;
+    line-height: 1em;
+    fill: #FFFFFF;
+    color: #FFFFFF;
+}
+
+.elementor-11072 .elementor-element.elementor-element-3b24e2d .wcf__btn a.wcf-btn-underline:after {
+    background-color: #FFFFFF;
+}
+
+.elementor-11072 .elementor-element.elementor-element-3b24e2d .wcf__btn a.wcf-btn-mask:after {
+    color: #FFFFFF;
+}
+
+.elementor-11072 .elementor-element.elementor-element-1ae20b7 .wcf__btn a {
+    font-family: "DM Sans", Sans-serif;
+    font-size: 24px;
+    font-weight: 400;
+    line-height: 1em;
+    fill: #FFFFFF;
+    color: #FFFFFF;
+}
+
+.elementor-11072 .elementor-element.elementor-element-1ae20b7 .wcf__btn a.wcf-btn-underline:after {
+    background-color: #FFFFFF;
+}
+
+.elementor-11072 .elementor-element.elementor-element-1ae20b7 .wcf__btn a.wcf-btn-mask:after {
+    color: #FFFFFF;
+}
+
+.elementor-11072 .elementor-element.elementor-element-626ecb6 .wcf__btn a {
+    font-family: "DM Sans", Sans-serif;
+    font-size: 24px;
+    font-weight: 400;
+    line-height: 1em;
+    fill: #FFFFFF;
+    color: #FFFFFF;
+}
+
+.elementor-11072 .elementor-element.elementor-element-626ecb6 .wcf__btn a.wcf-btn-underline:after {
+    background-color: #FFFFFF;
+}
+
+.elementor-11072 .elementor-element.elementor-element-626ecb6 .wcf__btn a.wcf-btn-mask:after {
+    color: #FFFFFF;
+}
+
+.elementor-11072 .elementor-element.elementor-element-ad0c96e .wcf__btn a {
+    font-family: "DM Sans", Sans-serif;
+    font-size: 24px;
+    font-weight: 400;
+    line-height: 1em;
+    fill: #FFFFFF;
+    color: #FFFFFF;
+}
+
+.elementor-11072 .elementor-element.elementor-element-ad0c96e .wcf__btn a.wcf-btn-underline:after {
+    background-color: #FFFFFF;
+}
+
+.elementor-11072 .elementor-element.elementor-element-ad0c96e .wcf__btn a.wcf-btn-mask:after {
+    color: #FFFFFF;
+}
+
+.elementor-11072 .elementor-element.elementor-element-30242c9 .wcf__btn a {
+    font-family: "DM Sans", Sans-serif;
+    font-size: 24px;
+    font-weight: 400;
+    line-height: 1em;
+    fill: #FFFFFF;
+    color: #FFFFFF;
+}
+
+.elementor-11072 .elementor-element.elementor-element-30242c9 .wcf__btn a.wcf-btn-underline:after {
+    background-color: #FFFFFF;
+}
+
+.elementor-11072 .elementor-element.elementor-element-30242c9 .wcf__btn a.wcf-btn-mask:after {
+    color: #FFFFFF;
+}
+
+.elementor-11072 .elementor-element.elementor-element-97b476c {
+    --display: flex;
+    --justify-content: center;
+    --align-items: center;
+    --container-widget-width: calc((1 - var(--container-widget-flex-grow)) * 100%);
+    border-style: solid;
+    --border-style: solid;
+    border-width: 1px 0px 0px 0px;
+    --border-top-width: 1px;
+    --border-right-width: 0px;
+    --border-bottom-width: 0px;
+    --border-left-width: 0px;
+    border-color: #FFFFFF1A;
+    --border-color: #FFFFFF1A;
+    --padding-top: 38px;
+    --padding-bottom: 39px;
+    --padding-left: 20px;
+    --padding-right: 20px;
+    --z-index: 2;
+}
+
+.elementor-11072 .elementor-element.elementor-element-956d2cd {
+    --wcf-duration: 1000ms;
+    --wcf-delay: 0ms;
+    --wcf-ease: ease;
+}
+
+.elementor-11072 .elementor-element.elementor-element-956d2cd .wcf--text {
+    color: #999999;
+}
+
+.elementor-11072 .elementor-element.elementor-element-956d2cd .wcf--text,
+.elementor-11072 .elementor-element.elementor-element-956d2cd .wcf--text * {
+    font-family: "DM Sans", Sans-serif;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 1.222em;
+}
+
+.elementor-11072 .elementor-element.elementor-element-956d2cd .wcf--text a:hover,
+.elementor-11072 .elementor-element.elementor-element-956d2cd .wcf--text a:focus {
+    color: #FF5824 !important;
+}
+
+@media(min-width:768px) {
+    .elementor-11072 .elementor-element.elementor-element-8a3dc0c {
+        --content-width: 1702px;
+    }
+}
+
+@media(max-width:1366px) {
+    .elementor-11072 .elementor-element.elementor-element-4669feb .title {
+        font-size: 180px;
+    }
+
+    .elementor-11072 .elementor-element.elementor-element-8a3dc0c {
+        --padding-top: 10px;
+        --padding-bottom: 80px;
+        --padding-left: 20px;
+        --padding-right: 20px;
+    }
+}
+
+@media(max-width:1200px) {
+    .elementor-11072 .elementor-element.elementor-element-4669feb .title {
+        font-size: 150px;
+    }
+
+    .elementor-11072 .elementor-element.elementor-element-8a3dc0c {
+        --padding-top: 23px;
+        --padding-bottom: 80px;
+        --padding-left: 20px;
+        --padding-right: 20px;
+    }
+}
+
+@media(max-width:1024px) {
+    .elementor-11072 .elementor-element.elementor-element-4669feb .title {
+        font-size: 150px;
+    }
+
+    .elementor-11072 .elementor-element.elementor-element-8a3dc0c {
+        --padding-top: 25px;
+        --padding-bottom: 70px;
+        --padding-left: 20px;
+        --padding-right: 20px;
+    }
+}
+
+@media(max-width:880px) {
+    .elementor-11072 .elementor-element.elementor-element-4669feb .title {
+        font-size: 100px;
+    }
+
+    .elementor-11072 .elementor-element.elementor-element-8a3dc0c {
+        --padding-top: 30px;
+        --padding-bottom: 60px;
+        --padding-left: 20px;
+        --padding-right: 20px;
+    }
+
+    .elementor-11072 .elementor-element.elementor-element-3b24e2d .wcf__btn a {
+        font-size: 20px;
+    }
+
+    .elementor-11072 .elementor-element.elementor-element-1ae20b7 .wcf__btn a {
+        font-size: 20px;
+    }
+
+    .elementor-11072 .elementor-element.elementor-element-626ecb6 .wcf__btn a {
+        font-size: 20px;
+    }
+
+    .elementor-11072 .elementor-element.elementor-element-ad0c96e .wcf__btn a {
+        font-size: 20px;
+    }
+
+    .elementor-11072 .elementor-element.elementor-element-30242c9 .wcf__btn a {
+        font-size: 20px;
+    }
+
+    .elementor-11072 .elementor-element.elementor-element-97b476c {
+        --padding-top: 30px;
+        --padding-bottom: 30px;
+        --padding-left: 20px;
+        --padding-right: 20px;
+    }
+}
+
+@media(max-width:767px) {
+    .elementor-11072 .elementor-element.elementor-element-4669feb .title {
+        font-size: 50px;
+    }
+
+    .elementor-11072 .elementor-element.elementor-element-8a3dc0c {
+        --padding-top: 3px;
+        --padding-bottom: 30px;
+        --padding-left: 15px;
+        --padding-right: 15px;
+    }
+
+    .elementor-11072 .elementor-element.elementor-element-3b24e2d .wcf__btn a {
+        font-size: 14px;
+    }
+
+    .elementor-11072 .elementor-element.elementor-element-1ae20b7 .wcf__btn a {
+        font-size: 14px;
+    }
+
+    .elementor-11072 .elementor-element.elementor-element-626ecb6 .wcf__btn a {
+        font-size: 14px;
+    }
+
+    .elementor-11072 .elementor-element.elementor-element-ad0c96e .wcf__btn a {
+        font-size: 14px;
+    }
+
+    .elementor-11072 .elementor-element.elementor-element-30242c9 .wcf__btn a {
+        font-size: 14px;
+    }
+
+    .elementor-11072 .elementor-element.elementor-element-97b476c {
+        --padding-top: 20px;
+        --padding-bottom: 20px;
+        --padding-left: 15px;
+        --padding-right: 15px;
+    }
+
+    .elementor-11072 .elementor-element.elementor-element-956d2cd {
+        text-align: center;
+    }
+
+    .elementor-11072 .elementor-element.elementor-element-956d2cd .wcf--text,
+    .elementor-11072 .elementor-element.elementor-element-956d2cd .wcf--text * {
+        font-size: 16px;
+    }
+}
